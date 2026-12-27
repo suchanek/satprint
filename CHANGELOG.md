@@ -6,6 +6,11 @@ project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Security
+
+- **filelock 4.7.0** in the lock, clearing 30 Dependabot alerts fixed in
+  4.3.0. Only the development tools use it.
+
 ## [0.5.2] - 2026-11-23
 
 ### Changed

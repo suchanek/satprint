@@ -10,6 +10,11 @@ project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 - **filelock 4.7.0** in the lock, clearing 30 Dependabot alerts fixed in
   4.3.0. Only the development tools use it.
+- **overturemaps 2.2.0** in the lock, up from 1.0.2, which was withdrawn from
+  PyPI over CVEs in orjson. The new version does not use orjson, so four
+  alerts with no fixed orjson version, one of them critical, no longer apply.
+  If you installed the `overture` extra, upgrade it with
+  `pip install -U overturemaps`.
 
 ## [0.5.2] - 2026-11-23
 

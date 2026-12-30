@@ -276,8 +276,8 @@ def _lattice(
     r, c = np.nonzero(near)
     step = max(1, int(lattice_mm / cell))
     while True:
-        ir = np.unique(np.append(np.arange(0, rows, step), rows - 1))
-        ic = np.unique(np.append(np.arange(0, cols, step), cols - 1))
+        ir = np.unique(np.append(np.arange(0, rows, step), [rows - 1]))
+        ic = np.unique(np.append(np.arange(0, cols, step), [cols - 1]))
         if step == 1:
             return ir, ic, 0.0, 0.0
         # Lattice cell of each node, and its place in that cell.

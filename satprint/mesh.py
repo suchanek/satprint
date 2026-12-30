@@ -399,8 +399,8 @@ def write_3mf(
     if not parts:
         raise ValueError("no parts with faces to write")
     filament = {c: i + 1 for i, c in enumerate(dict.fromkeys(p[2] for p in parts))}
-    lo = np.min([p[1].vertices.min(axis=0) for p in parts], axis=0)
-    hi = np.max([p[1].vertices.max(axis=0) for p in parts], axis=0)
+    lo = np.array([p[1].vertices.min(axis=0) for p in parts]).min(axis=0)
+    hi = np.array([p[1].vertices.max(axis=0) for p in parts]).max(axis=0)
     dx, dy = np.asarray(plate_center) - (lo[:2] + hi[:2]) / 2
     out = [
         '<?xml version="1.0" encoding="UTF-8"?>\n',

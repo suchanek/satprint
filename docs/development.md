@@ -59,6 +59,6 @@ docs/           this site
 
 ## Knowledge graphs
 
-`pycodekg` and `dockg` index the repo for agents through `.mcp.json`. They are
-global tools, not dependencies, and `[tool.pycodekg]` and `[tool.dockg]` in
-`pyproject.toml` set what they index.
+`pycodekg` and `dockg` index the repo for agents through their Claude Code
+plugins. They are global tools, not dependencies, and `[tool.pycodekg]` and
+`[tool.dockg]` in `pyproject.toml` set what they index.

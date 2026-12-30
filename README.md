@@ -333,9 +333,9 @@ pytest -q
 ```
 
 The pre-commit hooks run the standard file checks, ruff, detect-secrets, ty and
-pytest. `pycodekg` and `dockg` index the repo for agents through `.mcp.json`;
-they are global tools, not dependencies. To build the docs site locally, run
-`poetry install --with docs` and `mkdocs serve`.
+pytest. `pycodekg` and `dockg` index the repo for agents through their Claude
+Code plugins; they are global tools, not dependencies. To build the docs site
+locally, run `poetry install --with docs` and `mkdocs serve`.
 
 ## Docker
 

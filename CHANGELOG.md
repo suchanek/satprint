@@ -8,6 +8,10 @@ project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### Security
 
+- **pyarrow 27.0.0** in the lock, for CVE-2026-111497 (critical), a flaw in
+  the Brotli decoder it carries, fixed in 26.0.1. Only the `overture` extra
+  brings it in; if you installed that extra, upgrade it with `pip install -U
+  pyarrow`.
 - **filelock 4.7.0** in the lock, clearing 30 Dependabot alerts fixed in
   4.3.0. Only the development tools use it.
 - **overturemaps 2.2.0** in the lock, up from 1.0.2, which was withdrawn from
